@@ -6,7 +6,7 @@ blueprint:
     - Fenster zu → Komfort- oder Absenktemperatur je nach Anwesenheit
     - Anwesenheitswechsel → Temperatur anpassen (nur wenn alle Fenster zu)
   domain: automation
-  source_url: https://example.com/raumheizung_anwesenheit_fenster_blueprint
+  source_url: https://github.com/brdcg/homeassistant/blob/main/blueprints/heating_presence_window.yaml
   input:
     climate_entity:
       name: Klima-/Heizungs-Entität des Raums
